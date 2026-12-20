@@ -1,0 +1,66 @@
+{
+  "kisi_sayisi": 297,
+  "saglikli": 160,
+  "hasta": 137,
+  "egitim_sayisi": 237,
+  "test_sayisi": 60,
+  "egitim_dogrulugu": 0.869198312236287,
+  "test": {
+    "esik": 0.5,
+    "dogruluk": 0.8666666666666667,
+    "duyarlilik": 0.8214285714285714,
+    "ozgulluk": 0.90625,
+    "dogru_saglikli": 29,
+    "yanlis_alarm": 3,
+    "kacan_hasta": 5,
+    "dogru_hasta": 23
+  },
+  "auc": 0.9497767857142857,
+  "esikler": [
+    {
+      "esik": 0.3,
+      "dogruluk": 0.8047138047138047,
+      "duyarlilik": 0.8905109489051095,
+      "ozgulluk": 0.73125,
+      "dogru_saglikli": 117,
+      "yanlis_alarm": 43,
+      "kacan_hasta": 15,
+      "dogru_hasta": 122
+    },
+    {
+      "esik": 0.5,
+      "dogruluk": 0.8316498316498316,
+      "duyarlilik": 0.7956204379562044,
+      "ozgulluk": 0.8625,
+      "dogru_saglikli": 138,
+      "yanlis_alarm": 22,
+      "kacan_hasta": 28,
+      "dogru_hasta": 109
+    },
+    {
+      "esik": 0.7,
+      "dogruluk": 0.8215488215488216,
+      "duyarlilik": 0.6715328467153284,
+      "ozgulluk": 0.95,
+      "dogru_saglikli": 152,
+      "yanlis_alarm": 8,
+      "kacan_hasta": 45,
+      "dogru_hasta": 92
+    }
+  ],
+  "capraz_dogrulama": {
+    "Lojistik regresyon": {
+      "ortalama": 0.8316091954022988,
+      "sapma": 0.07605730711020904
+    },
+    "SVM": {
+      "ortalama": 0.8081609195402297,
+      "sapma": 0.08152245673781976
+    },
+    "Yapay sinir ağı": {
+      "ortalama": 0.7747126436781608,
+      "sapma": 0.11012909946669872
+    }
+  },
+  "herkese_saglikli": 0.5387205387205387
+}
