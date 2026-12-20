@@ -122,7 +122,10 @@ if "ornek" not in st.session_state:
     ornek_getir()
 
 # Sunumda kaydırmak gerekmesin diye boşlukları azaltıyoruz.
+# Kaydırma çubuğunun yeri hep ayrılı kalıyor: yoksa çubuk görünüp kayboldukça
+# sayfa genişliği değişiyor ve ekran sağa sola titriyor.
 st.markdown("""<style>
+[data-testid="stMain"] {scrollbar-gutter: stable;}
 [data-testid="stHeader"] {display: none;}
 .block-container {padding-top: 1rem; padding-bottom: 0.5rem;}
 [data-testid="stVerticalBlock"] {gap: 0.45rem;}
