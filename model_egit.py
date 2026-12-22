@@ -101,7 +101,7 @@ def main():
     # 6) Eşiği düşürürsek daha az hasta kaçar ama yanlış alarm artar.
     #    Çapraz doğrulamada herkes bir kez test olduğu için 297 kişinin hepsine bakabiliyoruz.
     herkes = cross_val_predict(model, X, y, cv=bolmeler, method="predict_proba")[:, 1]
-    esikler = [degerlendir(y, herkes, esik) for esik in (0.3, 0.5, 0.7)]
+    esikler = [degerlendir(y, herkes, esik) for esik in (0.3, 0.4, 0.5, 0.7)]
     print("\n--- EŞİK DEĞERİNİN ETKİSİ (297 kişi) ---")
     for s in esikler:
         print(f"Eşik {s['esik']}: kaçan hasta {s['kacan_hasta']}, "

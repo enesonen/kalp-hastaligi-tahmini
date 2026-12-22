@@ -28,6 +28,16 @@
       "dogru_hasta": 122
     },
     {
+      "esik": 0.4,
+      "dogruluk": 0.8249158249158249,
+      "duyarlilik": 0.8248175182481752,
+      "ozgulluk": 0.825,
+      "dogru_saglikli": 132,
+      "yanlis_alarm": 28,
+      "kacan_hasta": 24,
+      "dogru_hasta": 113
+    },
+    {
       "esik": 0.5,
       "dogruluk": 0.8316498316498316,
       "duyarlilik": 0.7956204379562044,

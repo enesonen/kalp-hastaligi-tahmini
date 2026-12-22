@@ -33,6 +33,21 @@ Aynı bölmelerle SVM %80,8, yapay sinir ağı %77,5 doğruluk verdi. İkisi iç
 
 Test grubu küçük olduğu için modelin başarısı değerlendirilirken çapraz doğrulama sonucunu esas almak daha doğrudur.
 
+## Modelin kaçırdığı bir hasta
+
+Test grubundaki 5 kaçan hastadan biri 59 yaşında bir kadın. Model %44 olasılık verdi, 0,5 eşiğinin altında kaldığı için sağlıklı dedi.
+
+![Modelin kaçırdığı hasta](ciktilar/demo_kacan_hasta.png)
+
+Eşik 0,40 olsaydı bu kişi yakalanırdı, ama yanlış alarm da artardı. Çapraz doğrulamada 297 kişinin tamamı için:
+
+| Eşik | Kaçan hasta | Yanlış alarm | Doğruluk |
+|---|---|---|---|
+| 0,3 | 15 | 43 | %80,5 |
+| 0,4 | 24 | 28 | %82,5 |
+| 0,5 | 28 | 22 | %83,2 |
+| 0,7 | 45 | 8 | %82,2 |
+
 ## Dosyalar
 
 | Dosya | Görevi |
